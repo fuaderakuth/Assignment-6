@@ -147,4 +147,4 @@ group by d.department_id;
 Select l.location_name, e.employee_name
 from employees e
 right join location l 
-on e.location_id = l.location_id; ```
+on e.location_id = l.location_id;
